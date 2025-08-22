@@ -1,18 +1,31 @@
 # 🧾 Merchant KYC Analysis
 
-A compliance analytics solution designed to evaluate merchant onboarding, KYC verification, and risk profiling. This system empowers financial institutions and compliance teams with predictive insights and dashboards for fraud prevention and regulatory adherence.
+A full-stack compliance analytics solution designed to evaluate merchant onboarding, KYC verification, and risk profiling. This project analyzes **100,000+ merchant records** to empower financial institutions and compliance teams with predictive insights and interactive dashboards for fraud prevention and regulatory adherence.
+
+---
+
+## 🚗 GitHub Project Repository  
+🔗 [Click to view Merchant-KYC-analysis](https://github.com/aneshraj-d96/Merchant-KYC-analysis)
 
 ---
 
 ## 🧠 Project Overview
 
-Ensuring KYC compliance is critical for fraud mitigation and regulatory integrity. This project analyzes **100,000+ merchant records** to assess verification status, document validity, and risk levels across onboarding workflows.
+KYC compliance is a cornerstone of financial integrity and fraud mitigation. This project delivers an end-to-end analytics platform that enables:
 
-**Key Objectives:**
+- 📊 Verification tracking and document validation  
+- 🛡️ Risk profiling and review prediction  
+- 📅 Onboarding timeline analysis  
+- 📈 Executive dashboards for compliance monitoring  
+
+---
+
+## 🎯 Key Objectives
+
 - Clean and preprocess merchant KYC data  
-- Engineer features for compliance modeling and dashboarding  
-- Build classification models to predict review status and risk  
-- Deploy interactive dashboards for compliance monitoring  
+- Engineer features for review status and risk modeling  
+- Build classification models to predict compliance outcomes  
+- Deploy interactive dashboards for stakeholder decision-making  
 
 ---
 
@@ -27,7 +40,7 @@ Ensuring KYC compliance is critical for fraud mitigation and regulatory integrit
 | `sqlconnect.py`                  | Python script for SQL database connection                                  |
 | `app.py`                         | Streamlit app for dashboard deployment                                     |
 | `merchant_kyc.ipynb`             | Jupyter notebook with EDA, modeling, and insights                          |
-| `merchant_kyc_dashboard`         | Interactive dashboard file (Streamlit or Power BI)                         |
+| `merchant_kyc_dashboard`         | Power BI or Streamlit dashboard visualizing compliance metrics             |
 
 ---
 
@@ -43,11 +56,11 @@ Ensuring KYC compliance is critical for fraud mitigation and regulatory integrit
 
 ## 📈 Exploratory Data Analysis
 
-- Distribution of KYC status across address proof types  
-- Compliance score trends by risk level  
-- Review status breakdown by document validity  
-- Onboarding timeline analysis  
-- Correlation matrix of compliance features  
+- 📊 Distribution of KYC status across address proof types  
+- 🛡️ Compliance score trends by risk level  
+- 🔍 Review status breakdown by document validity  
+- 📅 Onboarding timeline and volume analysis  
+- 🧠 Correlation matrix of compliance features  
 
 ---
 
@@ -56,13 +69,14 @@ Ensuring KYC compliance is critical for fraud mitigation and regulatory integrit
 - **Target Variable**: `review_status`  
 - **Algorithms Used**: Logistic Regression, Random Forest, XGBoost  
 - **Evaluation Metrics**: Accuracy, Precision, Recall, F1 Score  
-- **Feature Importance**: `compliance_score`, `kyc_status`, `address_proof_valid`, `risk_level`  
+- **Top Features**: `compliance_score`, `kyc_status`, `address_proof_valid`, `risk_level`  
 
 ---
 
 ## 📊 Dashboard Overview
 
-Built using **Streamlit**, the dashboard includes:
+### 🔷 Power BI Dashboard  
+Visualizes KYC performance and risk segmentation:
 
 - 🧾 KYC verification summary  
 - 📊 Compliance score distribution  
@@ -70,7 +84,21 @@ Built using **Streamlit**, the dashboard includes:
 - 📅 Onboarding trends and review status  
 - 🔍 Document validity and fraud flags  
 
-> _Add your hosted dashboard screenshot or link here once available._
+![Power BI Preview](https://image2url.com/images/1755867898328-66769c39-e4fc-4b4e-b469-948fb669e957.png)  
+![Power BI Preview](https://image2url.com/images/1755867929068-e8e10781-15fb-42c4-bb6b-01c858d29410.png)
+
+---
+
+### 🟢 Streamlit App  
+Interactive dashboard for real-time compliance insights:
+
+- 📈 Predict review status based on merchant attributes  
+- 📊 Feature importance visualization  
+- 🧾 KYC status and document validity filters  
+- 🛡️ Risk profiling and fraud flagging  
+
+![Streamlit Preview](https://image2url.com/images/1755867951222-2c235fd1-2c48-4208-bd6f-edd2eb9290ac.png)  
+![Streamlit Preview](https://image2url.com/images/1755867988912-f7be9b2e-1bbb-4f0d-b6be-2e8894288272.png)
 
 ---
 
@@ -96,7 +124,7 @@ Built using **Streamlit**, the dashboard includes:
 
 - **Python**: Pandas, NumPy, Scikit-learn, Streamlit  
 - **SQL**: Data extraction and filtering  
-- **Visualization**: Matplotlib, Seaborn, Plotly  
+- **Visualization**: Power BI, Matplotlib, Seaborn, Plotly  
 - **Deployment**: Streamlit Cloud, GitHub, Git LFS  
 
 ---
@@ -113,6 +141,5 @@ Built using **Streamlit**, the dashboard includes:
 ## 👤 Author
 
 **Anesh Raj**  
-Data Analyst | Data Scientist | Business Analyst  
-Focused on multi-industry impact through predictive modeling and dashboarding.  
-📍 Chennai, India
+  
+🔗 [GitHub Profile](https://github.com/aneshraj-d96)
